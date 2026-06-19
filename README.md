@@ -220,14 +220,4 @@ This system is applicable to:
 
 ---
 
-## Connect with the Developer
-
-This project demonstrates advanced AI engineering for energy systems. For opportunities, insights, or collaboration:
-
-- **Portfolio**: https://umatechai.vercel.app/
-- **Website**: umaai.tech
-- **LinkedIn**: https://www.linkedin.com/in/umamaheshwara-reddy-193194279/
-
----
-
 **Created with focus on intelligent energy management**
